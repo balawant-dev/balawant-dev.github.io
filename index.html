@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Balawant Kumar — Mobile Application Architect & Flutter Engineer</title>
+<meta name="description" content="Balawant Kumar | Flutter Developer with 10+ Live Play Store Apps, Real-Time Systems, Payment Gateways, Maps, DSA & Java Backend." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+    :root {
+--bg-primary: #090C10;
+--bg-surface: #111620;
+--border-subtle: rgba(255, 255, 255, 0.08);
+--accent-gold: #E2B857;
+--accent-gold-dim: rgba(226, 184, 87, 0.12);
+}
+body {
+font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+background-color: var(--bg-primary);
+color: #F3F4F6;
+letter-spacing: -0.01em;
+}
+    .font-mono {
+font-family: 'JetBrains Mono', monospace;
+}
+    .exec-card {
+background: linear-gradient(180deg, rgba(22, 28, 39, 0.85) 0%, rgba(15, 20, 29, 0.95) 100%);
+border: 1px solid var(--border-subtle);
+transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+    .exec-card:hover {
+transform: translateY(-4px);
+border-color: rgba(226, 184, 87, 0.45);
+box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.8), 0 0 25px -10px rgba(226, 184, 87, 0.15);
+}
+    .gold-gradient {
+background: linear-gradient(135deg, #F5D78E 0%, #D4A23E 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+    .subtle-grid {
+background-size: 48px 48px;
+background-image:
+linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+}
+</style>
+</head>
+<body class="antialiased selection:bg-[#E2B857] selection:text-[#090C10]">
+
+<!-- Top Navigation -->
+<header class="fixed top-0 inset-x-0 z-50 bg-[#090C10]/90 backdrop-blur-md border-b border-white/[0.07]">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+<a href="#" class="flex items-center gap-3 group">
+<div class="w-9 h-9 rounded-lg bg-[#161D29] border border-[#E2B857]/40 flex items-center justify-center text-[#E2B857] font-mono font-bold text-sm group-hover:border-[#E2B857] transition">
+BK
+</div>
+<div>
+<span class="font-bold text-white tracking-tight text-base block leading-none">Balawant Kumar</span>
+<span class="text-[11px] font-mono text-slate-400">Flutter & Systems Engineer</span>
+</div>
+</a>
+
+<nav class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider text-slate-400">
+<a href="#capabilities" class="hover:text-[#E2B857] transition">Architecture</a>
+<a href="#apps" class="hover:text-[#E2B857] transition">Live Apps (9)</a>
+<a href="#experience" class="hover:text-[#E2B857] transition">Experience</a>
+<a href="#stack" class="hover:text-[#E2B857] transition">Skills & DSA</a>
+</nav>
+
+<div class="flex items-center gap-3">
+<a href="tel:+919161470607" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 text-xs font-medium text-slate-200 transition">
+<i data-lucide="phone" class="w-3.5 h-3.5 text-[#E2B857]"></i>
+<span>+91 9161470607</span>
+</a>
+<a href="#contact" class="px-4 py-2 rounded-lg bg-[#E2B857] hover:bg-[#ecc56b] text-[#090C10] font-bold text-xs uppercase tracking-wider transition">
+Schedule Interview
+</a>
+</div>
+</div>
+</header>
+
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 md:pt-40 md:pb-24 subtle-grid border-b border-white/[0.07]">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="flex flex-col-reverse lg:flex-row items-center justify-between gap-12">
+
+<!-- Hero Copy -->
+<div class="flex-1 text-center lg:text-left">
+<div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-md bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] font-mono text-xs font-medium mb-6">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+OPEN TO SENIOR / PRODUCT FLUTTER ROLES
+</div>
+
+<h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-white tracking-tight leading-[1.12] mb-5">
+Engineering High-Scale <br class="hidden sm:block" />
+<span class="gold-gradient">Mobile Applications</span> That Ship.
+</h1>
+
+<p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8 font-normal">
+I’m <strong class="text-white font-semibold">Balawant Kumar</strong>, a Flutter Engineer at <strong class="text-white font-semibold">Tekniko Global Pvt Ltd</strong> specializing in end-to-end production apps, real-time WebSocket/AI chat systems, multi-window video workflows, live GPS fleet tracking, and multi-gateway payment architectures—backed by strong <strong class="text-[#E2B857] font-medium">DSA fundamentals</strong> and <strong class="text-[#E2B857] font-medium">Java backend engineering</strong>.
+</p>
+
+<!-- Primary CTAs -->
+<div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 mb-10">
+<a href="#apps" class="px-6 py-3 rounded-lg bg-[#E2B857] hover:bg-[#ecc56b] text-[#090C10] font-bold text-sm flex items-center gap-2 transition">
+<i data-lucide="layers" class="w-4 h-4"></i>
+Inspect 10+ Live Play Store Apps
+</a>
+<a href="https://www.linkedin.com/in/balawantdev" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-[#151B26] hover:bg-[#1C2433] border border-white/15 text-white font-semibold text-sm flex items-center gap-2 transition">
+<i data-lucide="linkedin" class="w-4 h-4 text-[#E2B857]"></i>
+LinkedIn
+</a>
+<a href="https://github.com/balawant-dev" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-[#151B26] hover:bg-[#1C2433] border border-white/15 text-white font-semibold text-sm flex items-center gap-2 transition">
+<i data-lucide="github" class="w-4 h-4 text-slate-300"></i>
+GitHub
+</a>
+</div>
+
+<!-- Executive Metrics Strip -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-7 border-t border-white/10 text-left">
+<div>
+<div class="text-2xl font-extrabold text-white font-mono">10+</div>
+<div class="text-xs text-slate-400 mt-0.5">Production Apps Shipped</div>
+</div>
+<div>
+<div class="text-2xl font-extrabold text-[#E2B857] font-mono">100K+</div>
+<div class="text-xs text-slate-400 mt-0.5">Peak Play Store Installs</div>
+</div>
+<div>
+<div class="text-2xl font-extrabold text-white font-mono">6+</div>
+<div class="text-xs text-slate-400 mt-0.5">Payment Gateways Integrated</div>
+</div>
+<div>
+<div class="text-2xl font-extrabold text-emerald-400 font-mono">DSA + Java</div>
+<div class="text-xs text-slate-400 mt-0.5">Core CS & Backend Track</div>
+</div>
+</div>
+</div>
+
+<!-- Executive Profile Frame -->
+<div class="relative flex-shrink-0">
+<div class="w-64 h-64 sm:w-76 sm:h-76 rounded-2xl bg-[#131924] p-2 border border-[#E2B857]/35 shadow-2xl">
+<div class="w-full h-full rounded-xl bg-[#0D1117] overflow-hidden relative flex items-center justify-center">
+<!-- Save your LinkedIn profile photo as 'profile.jpg' in the same GitHub folder -->
+<img
+src="profile.jpg"
+alt="Balawant Kumar - Flutter Developer"
+class="w-full h-full object-cover object-top"
+onerror="this.style.display='none'; document.getElementById('fallback-avatar').style.display='flex';"
+/>
+<div id="fallback-avatar" class="hidden flex-col items-center justify-center text-center p-6">
+<div class="w-20 h-20 rounded-full bg-[#E2B857]/15 border border-[#E2B857]/40 flex items-center justify-center text-2xl font-mono font-bold text-[#E2B857] mb-3">BK</div>
+<p class="text-sm font-bold text-white">Balawant Kumar</p>
+<p class="text-[11px] font-mono text-slate-400 mt-1">Place profile.jpg in repo</p>
+</div>
+</div>
+</div>
+
+<!-- Status Card -->
+<div class="mt-4 exec-card px-4 py-3 rounded-xl flex items-center justify-between gap-4">
+<div>
+<div class="text-[11px] font-mono uppercase text-slate-400">Current Organization</div>
+<div class="text-sm font-bold text-white">Tekniko Global Pvt Ltd</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-mono text-[11px] font-semibold">ACTIVE</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Complex Engineering Capabilities -->
+<section id="capabilities" class="py-20 border-b border-white/[0.07]">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="mb-12">
+<span class="font-mono text-xs uppercase tracking-widest text-[#E2B857]">Core Engineering Depth</span>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">Complex Systems I Architect & Build</h2>
+<p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+Beyond standard CRUD screens—production-tested implementations built for concurrency, low latency, and high user retention.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+<div class="exec-card p-6 rounded-xl">
+<div class="w-10 h-10 rounded-lg bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] flex items-center justify-center mb-4">
+<i data-lucide="bot" class="w-5 h-5"></i>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">Real-Time Live Chat & AI Assistants</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+Low-latency 1-to-1 & group messaging using WebSockets, Socket.io, and Firebase Firestore with typing indicators, media attachments, read receipts, and streaming LLM / AI Assistant interfaces.
+</p>
+</div>
+
+<div class="exec-card p-6 rounded-xl">
+<div class="w-10 h-10 rounded-lg bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] flex items-center justify-center mb-4">
+<i data-lucide="video" class="w-5 h-5"></i>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">Multi-Window Video & Live Calling</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+Interactive Picture-in-Picture (PiP) floating video windows alongside live chat, Agora/WebRTC audio-video consultation rooms, and smooth background playback handling.
+</p>
+</div>
+
+<div class="exec-card p-6 rounded-xl">
+<div class="w-10 h-10 rounded-lg bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] flex items-center justify-center mb-4">
+<i data-lucide="map-pin" class="w-5 h-5"></i>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">Advanced Maps & Live Fleet GPS</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+Custom Google Maps SDK integrations with animated vehicle markers, live route polylines, geofencing, ETA/distance matrix calculations, and battery-optimized background location tracking.
+</p>
+</div>
+
+<div class="exec-card p-6 rounded-xl">
+<div class="w-10 h-10 rounded-lg bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] flex items-center justify-center mb-4">
+<i data-lucide="credit-card" class="w-5 h-5"></i>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">All-Type Payment Gateways</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+Complete checkout and ledger flows supporting Razorpay, PhonePe PG, Cashfree, Stripe, direct UPI Intent, recurring subscriptions, wallet top-ups, and webhook verification.
+</p>
+</div>
+
+<div class="exec-card p-6 rounded-xl">
+<div class="w-10 h-10 rounded-lg bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] flex items-center justify-center mb-4">
+<i data-lucide="flame" class="w-5 h-5"></i>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">Complete Firebase & Offline-First</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+Deep Firebase suite mastery (Auth, Firestore, Realtime DB, FCM deep-link notifications, Crashlytics, Remote Config) paired with SQLite/Hive local caching for offline resilience.
+</p>
+</div>
+
+<div class="exec-card p-6 rounded-xl">
+<div class="w-10 h-10 rounded-lg bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] flex items-center justify-center mb-4">
+<i data-lucide="cpu" class="w-5 h-5"></i>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">DSA & Java Backend Engineering</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+Strong command over Data Structures & Algorithms for memory-efficient UI rendering, alongside active backend development in Core Java, Spring Boot, and REST API design.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Live Play Store Applications -->
+<section id="apps" class="py-20 border-b border-white/[0.07]">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<span class="font-mono text-xs uppercase tracking-widest text-[#E2B857]">Verified Production Releases</span>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">Published Google Play Applications</h2>
+<p class="text-slate-400 text-sm mt-2">Direct Play Store links with verified package IDs across diverse business verticals.</p>
+</div>
+
+<!-- Category Filters -->
+<div class="flex flex-wrap gap-2">
+<button onclick="filterApps('all', this)" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-[#E2B857] text-[#090C10] transition">All (9)</button>
+<button onclick="filterApps('commerce', this)" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white/[0.05] text-slate-300 hover:bg-white/10 transition">E-Commerce & Food</button>
+<button onclick="filterApps('mobility', this)" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white/[0.05] text-slate-300 hover:bg-white/10 transition">Cab & Fleet</button>
+<button onclick="filterApps('services', this)" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white/[0.05] text-slate-300 hover:bg-white/10 transition">Health, Edu & Live</button>
+</div>
+</div>
+
+<!-- Apps Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+<!-- 1. SNSS -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="services">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono text-xs font-bold">100K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#01</span>
+</div>
+<h3 class="text-xl font-bold text-white">Toppers' Wisdom</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">com.snss.android</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+High-scale organizational & community platform built for smooth media streaming, event broadcasts, push alerts, and high-concurrency user traffic.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Flutter</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">FCM Push</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">REST API</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=com.snss.android&hl=en_IN" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- 2. Cab Yatra -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="mobility">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] font-mono text-xs font-bold">10K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#02</span>
+</div>
+<h3 class="text-xl font-bold text-white">Cab Yatra</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">cabyatra.com.users</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+Outstation & local cab booking app with live Google Maps route rendering, dynamic fare calculation, real-time driver tracking, and digital payments.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Google Maps</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Live GPS</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Razorpay</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=cabyatra.com.users&hl=en_IN" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- 3. PMJ Jewels -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="commerce">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-[#E2B857]/10 border border-[#E2B857]/30 text-[#E2B857] font-mono text-xs font-bold">10K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#03</span>
+</div>
+<h3 class="text-xl font-bold text-white">PMJ Golden Peacock</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">com.pmjjewels.pmjjewels</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+Enterprise fine-jewelry commerce & gold savings scheme platform featuring high-res catalog caching, live bullion rates, and secure payment flows.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">E-Commerce</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Payment PG</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Image Cache</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=com.pmjjewels.pmjjewels&hl=en_IN" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- 4. Mann Fleet -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="mobility">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-white/[0.06] border border-white/15 text-slate-200 font-mono text-xs font-bold">5K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#04</span>
+</div>
+<h3 class="text-xl font-bold text-white">Mann Fleet</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">com.user.mannfleet</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+Commercial fleet booking and logistics coordination platform with live vehicle telemetry, trip scheduling, and automated invoicing.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Fleet GPS</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Polylines</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">GetX / API</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=com.user.mannfleet" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- 5. Indian Bite -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="commerce">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-white/[0.06] border border-white/15 text-slate-200 font-mono text-xs font-bold">5K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#05</span>
+</div>
+<h3 class="text-xl font-bold text-white">Indian Bite</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">com.indian.bite.user</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+Hyperlocal food ordering & delivery app supporting real-time kitchen/rider order tracking, multi-coupon cart engine, and UPI/wallet checkout.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Live Tracking</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">UPI Intent</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Firebase</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=com.indian.bite.user&hl=en_IN" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- 6. Positive Milk -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="commerce">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-white/[0.06] border border-white/15 text-slate-200 font-mono text-xs font-bold">5K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#06</span>
+</div>
+<h3 class="text-xl font-bold text-white">Positive Milk</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">positivemilk.com.users</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+Recurring morning dairy & essentials subscription app with calendar pause/resume scheduling, auto-debit prepaid wallet, and delivery alerts.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Subscriptions</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Prepaid Wallet</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Scheduler</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=positivemilk.com.users&hl=en_IN" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- 7. Make My Education -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="services">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-white/[0.06] border border-white/15 text-slate-200 font-mono text-xs font-bold">1K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#07</span>
+</div>
+<h3 class="text-xl font-bold text-white">Make My Education</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">com.makemyeducation.user</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+EdTech learning suite featuring adaptive video lectures, multi-window notes & chat, encrypted PDF study materials, and timed mock test analytics.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Video Streaming</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">PiP / Multi-Window</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">EdTech</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=com.makemyeducation.user&hl=en_IN" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- 8. User Health Care -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="services">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-white/[0.06] border border-white/15 text-slate-200 font-mono text-xs font-bold">1K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#08</span>
+</div>
+<h3 class="text-xl font-bold text-white">User Health Care</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">com.user.user_health_care</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+Telemedicine & healthcare booking platform supporting doctor slot scheduling, video/chat consultations, lab reports, and digital prescriptions.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Telemedicine</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Video & Chat</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Slot Engine</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=com.user.user_health_care&hl=en_IN" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- 9. AASM Astrology -->
+<div class="app-card exec-card rounded-xl p-6 flex flex-col justify-between" data-category="services">
+<div>
+<div class="flex items-center justify-between gap-3 mb-4">
+<span class="px-2.5 py-1 rounded bg-white/[0.06] border border-white/15 text-slate-200 font-mono text-xs font-bold">1K+ INSTALLS</span>
+<span class="text-xs font-mono text-slate-500">#09</span>
+</div>
+<h3 class="text-xl font-bold text-white">Astrology Matrix</h3>
+<p class="text-xs font-mono text-[#E2B857]/80 mt-0.5 mb-3">aasmastrology.matrix.app</p>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+Live consultation marketplace featuring per-minute wallet billing, real-time socket chat, live audio/video sessions, and AI-assisted Kundli insights.
+</p>
+</div>
+<div>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Live Socket Chat</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Per-Min Billing</span>
+<span class="px-2.5 py-1 rounded bg-white/[0.04] border border-white/[0.07] text-slate-300 font-mono text-[11px]">Live Video</span>
+</div>
+<a href="https://play.google.com/store/apps/details?id=aasmastrology.matrix.app&hl=en_IN" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-white/[0.05] hover:bg-[#E2B857] hover:text-[#090C10] border border-white/10 font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+<span>Google Play Store</span>
+<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Technical Skills, DSA & Java Backend -->
+<section id="stack" class="py-20 border-b border-white/[0.07] bg-[#0C1017]">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="mb-12">
+<span class="font-mono text-xs uppercase tracking-widest text-[#E2B857]">Technical Matrix</span>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">Engineering Stack & CS Foundations</h2>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+<div class="exec-card p-6 rounded-xl">
+<div class="text-xs font-mono uppercase text-[#E2B857] mb-3">01 / Mobile & UI</div>
+<h3 class="font-bold text-white text-base mb-4">Cross-Platform Core</h3>
+<ul class="space-y-2 text-sm text-slate-300 font-mono">
+<li>• Flutter & Dart (Null-Safety)</li>
+<li>• GetX, Provider, BLoC / Cubit</li>
+<li>• Clean Architecture / MVVM</li>
+<li>• Custom Animations & Shaders</li>
+<li>• Multi-Window & PiP Video</li>
+</ul>
+</div>
+
+<div class="exec-card p-6 rounded-xl">
+<div class="text-xs font-mono uppercase text-[#E2B857] mb-3">02 / Real-Time & AI</div>
+<h3 class="font-bold text-white text-base mb-4">Comms & Intelligence</h3>
+<ul class="space-y-2 text-sm text-slate-300 font-mono">
+<li>• WebSockets & Socket.io Chat</li>
+<li>• AI Assistant / LLM Streaming</li>
+<li>• WebRTC / Agora Video & Voice</li>
+<li>• Firebase (Auth, Firestore, FCM)</li>
+<li>• Offline SQLite & Hive Sync</li>
+</ul>
+</div>
+
+<div class="exec-card p-6 rounded-xl">
+<div class="text-xs font-mono uppercase text-[#E2B857] mb-3">03 / Maps & FinTech</div>
+<h3 class="font-bold text-white text-base mb-4">Payments & Geolocation</h3>
+<ul class="space-y-2 text-sm text-slate-300 font-mono">
+<li>• Razorpay, PhonePe, Cashfree</li>
+<li>• Stripe, UPI Intent & Wallets</li>
+<li>• Google Maps SDK & Polylines</li>
+<li>• Live Fleet & Geofencing</li>
+<li>• Play Console & App Signing</li>
+</ul>
+</div>
+
+<div class="exec-card p-6 rounded-xl border-[#E2B857]/30">
+<div class="text-xs font-mono uppercase text-emerald-400 mb-3">04 / CS & Backend Track</div>
+<h3 class="font-bold text-white text-base mb-4">DSA & Java Backend</h3>
+<ul class="space-y-2 text-sm text-slate-300 font-mono">
+<li>• Data Structures & Algorithms</li>
+<li>• Time & Space Optimization</li>
+<li>• Core Java & OOP Design</li>
+<li>• Spring Boot (Learning Phase)</li>
+<li>• REST APIs, JSON & SQL</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Work Experience -->
+<section id="experience" class="py-20 border-b border-white/[0.07]">
+<div class="max-w-4xl mx-auto px-4 sm:px-6">
+<div class="mb-12">
+<span class="font-mono text-xs uppercase tracking-widest text-[#E2B857]">Career Track</span>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-1">Professional Experience</h2>
+</div>
+
+<div class="space-y-6">
+<!-- Current -->
+<div class="exec-card p-6 sm:p-8 rounded-xl border-l-4 border-l-[#E2B857]">
+<div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+<div>
+<h3 class="text-xl font-bold text-white">Flutter Developer</h3>
+<a href="https://www.teknikoglobal.com/" target="_blank" rel="noopener noreferrer" class="text-[#E2B857] font-semibold text-sm hover:underline inline-flex items-center gap-1">
+Tekniko Global Pvt Ltd <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+</a>
+</div>
+<span class="px-3 py-1 rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono text-xs font-bold">CURRENT ROLE</span>
+</div>
+<ul class="text-slate-300 text-sm space-y-2.5 mt-4 leading-relaxed">
+<li>• Spearheaded end-to-end mobile architecture and Play Store delivery for 10+ production applications across mobility, e-commerce, healthcare, education, and live astrology domains.</li>
+<li>• Built complex real-time communication modules including live socket chat, AI assistant workflows, multi-window/PiP video sessions, and per-minute wallet billing engines.</li>
+<li>• Integrated multi-gateway payment systems (Razorpay, PhonePe, Cashfree, UPI Intent) and high-accuracy Google Maps live fleet tracking with background geolocation.</li>
+</ul>
+</div>
+
+<!-- Internship -->
+<div class="exec-card p-6 sm:p-8 rounded-xl border-l-4 border-l-slate-600">
+<div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+<div>
+<h3 class="text-xl font-bold text-white">Flutter Developer Intern</h3>
+<div class="text-slate-300 font-semibold text-sm">Alobha Technologies</div>
+</div>
+<span class="px-3 py-1 rounded bg-white/[0.05] border border-white/10 text-slate-300 font-mono text-xs font-semibold">INTERNSHIP</span>
+</div>
+<ul class="text-slate-300 text-sm space-y-2.5 mt-4 leading-relaxed">
+<li>• Developed modular, responsive Flutter UI components and implemented state management patterns for cross-platform Android and iOS builds.</li>
+<li>• Integrated RESTful APIs, Firebase authentication, push notifications, and local SQLite persistence in collaboration with backend engineers.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Executive Contact Section -->
+<section id="contact" class="py-20">
+<div class="max-w-4xl mx-auto px-4 sm:px-6">
+<div class="exec-card rounded-2xl p-8 sm:p-12 border border-[#E2B857]/30 text-center">
+<span class="font-mono text-xs uppercase tracking-widest text-[#E2B857]">Direct Hiring Desk</span>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-2 mb-4">Ready to Contribute From Day One</h2>
+<p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto mb-8">
+Available for technical interviews, architecture discussions, and Flutter / Mobile Engineering roles. Reach out directly—no middlemen.
+</p>
+
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto mb-8">
+<a href="tel:+919161470607" class="p-4 rounded-xl bg-[#0D1117] hover:bg-[#161D29] border border-white/10 hover:border-[#E2B857]/50 transition flex flex-col items-center gap-1.5">
+<i data-lucide="phone-call" class="w-5 h-5 text-[#E2B857]"></i>
+<span class="text-[11px] font-mono text-slate-400 uppercase">Direct Call</span>
+<span class="text-sm font-bold text-white">+91 9161470607</span>
+</a>
+
+<a href="https://wa.me/919161470607?text=Hi%20Balawant,%20we%20reviewed%20your%20portfolio%20and%20would%20like%20to%20schedule%20an%20interview." target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-[#0D1117] hover:bg-[#161D29] border border-emerald-500/30 hover:border-emerald-400 transition flex flex-col items-center gap-1.5">
+<i data-lucide="message-square" class="w-5 h-5 text-emerald-400"></i>
+<span class="text-[11px] font-mono text-emerald-400 uppercase">WhatsApp</span>
+<span class="text-sm font-bold text-white">Fast Response</span>
+</a>
+
+<a href="mailto:balawantra42@gmail.com" class="p-4 rounded-xl bg-[#0D1117] hover:bg-[#161D29] border border-white/10 hover:border-[#E2B857]/50 transition flex flex-col items-center gap-1.5">
+<i data-lucide="mail" class="w-5 h-5 text-[#E2B857]"></i>
+<span class="text-[11px] font-mono text-slate-400 uppercase">Email</span>
+<span class="text-sm font-bold text-white break-all">balawantra42@gmail.com</span>
+</a>
+</div>
+
+<div class="flex items-center justify-center gap-6 text-xs font-mono text-slate-400">
+<a href="https://www.linkedin.com/in/balawantdev" target="_blank" rel="noopener noreferrer" class="hover:text-[#E2B857] flex items-center gap-1.5 transition">
+<i data-lucide="linkedin" class="w-4 h-4"></i> linkedin.com/in/balawantdev
+</a>
+<span>|</span>
+<a href="https://github.com/balawant-dev" target="_blank" rel="noopener noreferrer" class="hover:text-[#E2B857] flex items-center gap-1.5 transition">
+<i data-lucide="github" class="w-4 h-4"></i> github.com/balawant-dev
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 border-t border-white/[0.07] text-center text-xs font-mono text-slate-500">
+<p>© <span id="year"></span> Balawant Kumar • Mobile Application Architect & Flutter Engineer</p>
+</footer>
+
+<script>
+lucide.createIcons();
+document.getElementById('year').textContent = new Date().getFullYear();
+
+function filterApps(category, btnElement) {
+const cards = document.querySelectorAll('.app-card');
+const buttons = document.querySelectorAll('.filter-btn');
+
+buttons.forEach(btn => {
+btn.classList.remove('bg-[#E2B857]', 'text-[#090C10]', 'font-bold');
+btn.classList.add('bg-white/[0.05]', 'text-slate-300', 'font-semibold');
+});
+
+btnElement.classList.remove('bg-white/[0.05]', 'text-slate-300', 'font-semibold');
+btnElement.classList.add('bg-[#E2B857]', 'text-[#090C10]', 'font-bold');
+
+cards.forEach(card => {
+if (category === 'all' || card.dataset.category === category) {
+card.style.display = 'flex';
+} else {
+card.style.display = 'none';
+}
+});
+}
+</script>
+</body>
+</html>
